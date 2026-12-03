@@ -109,7 +109,6 @@ python -m venv .venv
 source .venv/bin/activate
 
 pip install -r requirements.txt
-pip install ollama            # Python client for the vision feature
 ```
 
 ### 2. Configure API keys
@@ -133,15 +132,7 @@ DATA_GOV_API_KEY=your-data-gov-in-api-key
 ollama pull llama3.2-vision:11b-instruct-q4_K_M
 ```
 
-### 4. Point the server at the knowledge base
-
-In `app/backend_server.py`, set `csv_path` to the CSV inside this repo:
-
-```python
-csv_path = os.path.join(os.path.dirname(__file__), "resources", "schemes_kb.csv")
-```
-
-### 5. Run
+### 4. Run
 
 ```bash
 cd app

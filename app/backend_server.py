@@ -78,7 +78,7 @@ def vision_analysis():
     except Exception as e:
         return jsonify({'error': str(e), 'success': False}), 500
 if __name__ == '__main__':
-    csv_path = r"C:\farmer-support-tool\app\resources\schemes_kb.csv"
+    csv_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "resources", "schemes_kb.csv")
     if os.path.exists(csv_path):
         ingest_data_chromadb(csv_path)
     else:
