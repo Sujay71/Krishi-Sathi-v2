@@ -1,0 +1,15 @@
+Flask==3.0.3
+Flask-Cors==4.0.1
+pandas==2.3.3
+gTTS==2.5.4
+groq>=0.13.0,<1.0
+
+chromadb==0.5.23
+sentence-transformers==2.7.0
+transformers==4.46.3
+tokenizers==0.20.3
+torch==2.3.1
+
+tqdm>=4.66.0
+
+python-dotenv>=1.0.0
